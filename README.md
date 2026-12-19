@@ -9,6 +9,8 @@
 
 <sub>Windows · Android · Open Source · UI/UX · DIY</sub>
 
+### 🎂 My Birthday
+
 <p>
   <img src="https://raw.githubusercontent.com/SleekHealer7983/sleekhealer7983/main/count/booru-lewd/2booru-lewd.gif" alt="2" height="48">
   <img src="https://raw.githubusercontent.com/SleekHealer7983/sleekhealer7983/main/count/booru-lewd/0booru-lewd.gif" alt="0" height="48">
@@ -20,7 +22,6 @@
   <img src="https://raw.githubusercontent.com/SleekHealer7983/sleekhealer7983/main/count/booru-lewd/3booru-lewd.gif" alt="3" height="48">
 </p>
 
-### 🎂 My Birthday
 
 **December 23, 2009** · 2009.12.23
 
