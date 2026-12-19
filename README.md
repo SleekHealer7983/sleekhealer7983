@@ -1,6 +1,9 @@
 <div align="center">
 
-# Hey, I'm Sleek 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SleekHealer7983/sleekhealer7983/main/SleekLogo/4dark.png">
+  <img src="https://raw.githubusercontent.com/SleekHealer7983/sleekhealer7983/main/SleekLogo/reSleekLogo.png" alt="Sleek" height="100">
+</picture>
 
 **An open-source enthusiast who enjoys turning curious ideas into real projects.**
 
@@ -17,7 +20,11 @@
   <img src="https://raw.githubusercontent.com/SleekHealer7983/sleekhealer7983/main/count/booru-lewd/3booru-lewd.gif" alt="3" height="48">
 </p>
 
-[Projects](#-featured-projects) · [Tech Stack](#-toolbox) · [About](#-a-little-about-me)
+### 🎂 My Birthday
+
+**December 23, 2009** · 2009.12.23
+
+[简体中文](README.zh-CN.md) · [Projects](#-featured-projects) · [Tech Stack](#-toolbox) · [About](#-a-little-about-me)
 
 </div>
 
