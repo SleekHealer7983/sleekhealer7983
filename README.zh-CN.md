@@ -38,6 +38,10 @@
 
 你好！我是 **Sleek**，一名仍在学习中的高一开发者、开源爱好者，也是个喜欢折腾新东西的人。
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SleekHealer7983/sleekhealer7983/main/some%20SleekHealer/about_sleek_design.png" alt="Sleek 的自设形象" width="320">
+</p>
+
 我喜欢研究事物的工作原理、定制自己使用的系统，并尝试制作能够解决实际问题的小工具。目前主要感兴趣的方向有：
 
 - 🖥️ **Windows 与桌面体验** —— 启动器、系统定制，以及更舒服的交互界面。
