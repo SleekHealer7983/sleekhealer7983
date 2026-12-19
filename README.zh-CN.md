@@ -41,7 +41,7 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/SleekHealer7983/sleekhealer7983/main/some%20SleekHealer/about_sleek_design.png" alt="Sleek 的自设形象" width="320">
   <br>
-  <sub>这是我的自设（自我设定）。</sub>
+  <sub>这是我的自设（由Google Gemini生成）。</sub>
 </p>
 
 我喜欢研究事物的工作原理、定制自己使用的系统，并尝试制作能够解决实际问题的小工具。目前主要感兴趣的方向有：
