@@ -38,6 +38,8 @@
 
 你好！我是 **Sleek**，一名仍在学习中的高一开发者、开源爱好者，也是个喜欢折腾新东西的人。
 
+🌏 **民族：** 朝鲜族（조선족）
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/SleekHealer7983/sleekhealer7983/main/some%20SleekHealer/about_sleek_design.png" alt="Sleek 的自设形象" width="320">
   <br>
