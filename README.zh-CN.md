@@ -1,9 +1,12 @@
 <div align="center">
 
-# Hey, I'm <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SleekHealer7983/sleekhealer7983/main/SleekLogo/reSleekLogo4Dark.png">
-  <img src="https://raw.githubusercontent.com/SleekHealer7983/sleekhealer7983/main/SleekLogo/reSleekLogo.png" alt="Sleek" height="48" style="vertical-align: middle;">
-</picture>
+<h1>
+  Hey, I'm
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SleekHealer7983/sleekhealer7983/main/SleekLogo/reSleekLogo4Dark.png">
+    <img src="https://raw.githubusercontent.com/SleekHealer7983/sleekhealer7983/main/SleekLogo/reSleekLogo.png" alt="Sleek" height="48" style="vertical-align: middle;">
+  </picture>
+</h1>
 
 **一个热衷于开源、喜欢把奇思妙想变成实际项目的折腾爱好者。**
 
