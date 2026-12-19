@@ -1,13 +1,15 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SleekHealer7983/sleekhealer7983/main/SleekLogo/4dark.png">
-  <img src="https://raw.githubusercontent.com/SleekHealer7983/sleekhealer7983/main/SleekLogo/reSleekLogo.png" alt="Sleek" height="100">
+# Hey, I'm <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SleekHealer7983/sleekhealer7983/main/SleekLogo/reSleekLogo4Dark.png">
+  <img src="https://raw.githubusercontent.com/SleekHealer7983/sleekhealer7983/main/SleekLogo/reSleekLogo.png" alt="Sleek" height="48" style="vertical-align: middle;">
 </picture>
 
 **一个热衷于开源、喜欢把奇思妙想变成实际项目的折腾爱好者。**
 
 <sub>Windows · Android · 开源 · UI/UX · DIY</sub>
+
+### 🎂 我的生日
 
 <p>
   <img src="https://raw.githubusercontent.com/SleekHealer7983/sleekhealer7983/main/count/booru-lewd/2booru-lewd.gif" alt="2" height="48">
@@ -19,8 +21,6 @@
   <img src="https://raw.githubusercontent.com/SleekHealer7983/sleekhealer7983/main/count/booru-lewd/2booru-lewd.gif" alt="2" height="48">
   <img src="https://raw.githubusercontent.com/SleekHealer7983/sleekhealer7983/main/count/booru-lewd/3booru-lewd.gif" alt="3" height="48">
 </p>
-
-### 🎂 我的生日
 
 **2009 年 12 月 23 日** · 2009.12.23
 
