@@ -1,8 +1,8 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SleekHealer7983/sleekhealer7983/main/SleekLogo/4dark.png">
-  <img src="https://raw.githubusercontent.com/SleekHealer7983/sleekhealer7983/main/SleekLogo/reSleekLogo.png" alt="Sleek" height="100">
+# Hey, I'm <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SleekHealer7983/sleekhealer7983/main/SleekLogo/reSleekLogo4Dark.png">
+  <img src="https://raw.githubusercontent.com/SleekHealer7983/sleekhealer7983/main/SleekLogo/reSleekLogo.png" alt="Sleek" height="48" style="vertical-align: middle;">
 </picture>
 
 **An open-source enthusiast who enjoys turning curious ideas into real projects.**
