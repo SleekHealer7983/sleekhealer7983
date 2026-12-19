@@ -51,6 +51,7 @@ I like exploring how things work, customizing the systems I use, and building li
 - 🤖 **Android & AOSP** — custom ROMs, kernels, compatibility, and breathing new life into old apps.
 - 🎨 **UI engineering** — Material Design, expressive motion, and clean user experiences.
 - 🎵 **Music & the web** — music interfaces and small creative experiments.
+- 🎬 **MMD creation** — I also create MMD videos from time to time. [Watch my latest video on Bilibili](https://www.bilibili.com/video/BV1LsyNzqE9S/).
 - 🧩 **Open source** — learning in public, sharing code, and building things together.
 
 I'm still learning, so many of my projects are works in progress. That's part of the fun.
