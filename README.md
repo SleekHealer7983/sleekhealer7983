@@ -39,6 +39,8 @@
 
 Hi! I'm **Sleek** — a developer-in-progress, open-source fan, and enthusiastic tinkerer.
 
+🌏 **Ethnicity:** Ethnic Korean (조선족)
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/SleekHealer7983/sleekhealer7983/main/some%20SleekHealer/about_sleek_design.png" alt="Sleek's original character design" width="320">
   <br>
