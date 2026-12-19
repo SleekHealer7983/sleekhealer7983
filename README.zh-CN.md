@@ -1,11 +1,12 @@
 <div align="center">
 
 <h1>
-  Hey, I'm
+  你好，我是
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SleekHealer7983/sleekhealer7983/main/SleekLogo/reSleekLogo4Dark.png">
     <img src="https://raw.githubusercontent.com/SleekHealer7983/sleekhealer7983/main/SleekLogo/reSleekLogo.png" alt="Sleek" height="48" style="vertical-align: middle;">
   </picture>
+  👋
 </h1>
 
 **一个热衷于开源、喜欢把奇思妙想变成实际项目的折腾爱好者。**
@@ -35,7 +36,7 @@
 
 ## 🦊 关于我
 
-你好！我是 **Sleek**，一名仍在学习中的开发者、开源爱好者，也是个喜欢折腾新东西的人。
+你好！我是 **Sleek**，一名仍在学习中的高一开发者、开源爱好者，也是个喜欢折腾新东西的人。
 
 我喜欢研究事物的工作原理、定制自己使用的系统，并尝试制作能够解决实际问题的小工具。目前主要感兴趣的方向有：
 
